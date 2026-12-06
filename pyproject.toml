@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "textkit"
+version = "0.1.0"
+description = "Small text helper library"
+requires-python = ">=3.9"
+
+[tool.setuptools]
+packages = ["textkit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
